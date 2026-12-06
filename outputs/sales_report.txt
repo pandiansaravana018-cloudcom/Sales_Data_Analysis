@@ -1,0 +1,18 @@
+SALES DATA ANALYSIS REPORT
+==========================
+
+Total Revenue: 275300
+Total Quantity Sold: 38
+Average Order Value: 27530.00
+
+Best Selling Product: Mouse
+Highest Revenue Product: Laptop
+Best Performing Category: Electronics
+
+BUSINESS RECOMMENDATIONS
+========================
+1. Focus on selling: Mouse
+2. Promote high revenue product: Laptop
+3. Improve marketing for: Electronics
+
+Report generated successfully!
